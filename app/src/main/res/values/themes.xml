@@ -1,0 +1,11 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Base application theme. -->
+    <style name="Base.Theme.BagFare" parent="Theme.Material3.DayNight.NoActionBar">
+        <!-- Customize your light theme here. -->
+        <item name="colorPrimary">#2878B5</item>
+        <item name="colorSecondary">#2878B5</item>
+        <item name="colorControlActivated">#2878B5</item>
+    </style>
+
+    <style name="Theme.BagFare" parent="Base.Theme.BagFare" />
+</resources>

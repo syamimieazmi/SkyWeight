@@ -1,3 +1,4 @@
 <resources>
     <string name="app_name">SkyWeight</string>
+    <string name="project_url">https://github.com/syamimieazmi/SkyWeight</string>
 </resources>

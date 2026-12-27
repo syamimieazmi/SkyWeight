@@ -17,7 +17,7 @@ public class MainActivity extends AppCompatActivity {
     TextView result;
     boolean info;
 
-    static final String URL = "https://example.org/";
+    static final String URL = "https://github.com/syamimieazmi/SkyWeight";
     final int teal = 0xff183B56;
 
     int dp(int n) {
